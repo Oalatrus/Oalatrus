@@ -1,10 +1,15 @@
-# Hi, I’m Osama
+# Osama Al Atrush
 
-I’m a computer science student building web apps and relational databases with TypeScript, Next.js, and SQL.
+Computer science student building full-stack web apps and designing relational databases.
 
-## Featured projects
+## Selected work
 
-- **[Personal Finance Tracker](https://github.com/Oalatrus/personal-finance-tracker)** · Next.js, TypeScript, Supabase, Plaid  
-  A budgeting web app that imports bank transactions and tracks spending against monthly budgets.
-- **[Gym Management Database](https://github.com/Oalatrus/gym-sqlite-database)** · SQLite, SQL, Python  
-  A relational database for memberships, payments, and class bookings, with sample queries and automated tests.
+### [Personal Finance Tracker](https://github.com/Oalatrus/personal-finance-tracker)
+A budgeting app that syncs bank transactions and shows how much is left in each monthly budget.
+
+**Stack:** TypeScript, Next.js, Supabase, Plaid
+
+### [Gym Management Database](https://github.com/Oalatrus/gym-sqlite-database)
+A seven-table SQLite database for gym memberships, payments, and class bookings. Includes [a schema diagram](https://github.com/Oalatrus/gym-sqlite-database#database-diagram), sample reporting queries, and 27 automated tests.
+
+**Stack:** SQLite, SQL, Python
